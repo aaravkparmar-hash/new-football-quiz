@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Ball Knowledge Check</title>
+    <style>
+        /* 
+           Vibrant Animated Background Matrix: Light Blue, Dark Orange, Green, Pink, and Purple.
+           Accelerated fluid 6-second wave layout.
+        */
+        body {
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background: linear-gradient(135deg, 
+                #a7f3d0 0%,    
+                #bae6fd 25%,   
+                #f472b6 55%,   
+                #ea580c 75%,   
+                #8b5cf6 100%   
+            );
+            background-size: 300% 300%;
+            animation: liquidWave 6s ease-in-out infinite;
+            background-attachment: fixed;
+            color: #ffffff; 
+            overflow-x: hidden; 
+        }
+
+        @keyframes liquidWave {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Frosted Glass Container Card */
+        .quiz-container {
+            width: 92%;
+            max-width: 600px;
+            padding: 40px 30px;
+            margin: 20px;
+            background: rgba(255, 255, 255, 0.16); 
+            border-radius: 32px;
+            border: 1px solid rgba(255, 255, 255, 0.45); 
+            backdrop-filter: blur(35px) saturate(130%);
+            -webkit-backdrop-filter: blur(35px) saturate(130%);
+            box-shadow: 0 24px 60px rgba(15, 23, 42, 0.15); 
+            box-sizing: border-box;
+        }
+
+        .header-area {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .main-title {
+            font-size: 32px;
+            font-weight: 800;
+            margin: 0 0 10px 0;
+            color: #ffffff; 
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+            letter-spacing: -0.03em;
+        }
+
+        .quiz-card-block {
+            background: rgba(255, 255, 255, 0.06);
+            padding: 24px;
+            border-radius: 24px;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            margin-bottom: 30px;
+        }
+
+        .question-text {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: #ffffff;
+            text-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+            line-height: 1.4;
+        }
+
+        .options-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        /* Premium iOS 26 Liquid Glass Buttons */
+        .liquid-glass-btn {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 18px 24px;
+            font-size: 18px;
+            font-weight: 700;
+            color: #ffffff;
+            text-align: left;
+            border: none;
+            cursor: pointer;
+            outline: none;
+            display: block; 
+            
+            border-radius: 20px; 
+            background: rgba(255, 255, 255, 0.18);
+            backdrop-filter: blur(25px) brightness(1.05) contrast(0.95);
+            -webkit-backdrop-filter: blur(25px) brightness(1.05) contrast(0.95);
+
+            box-shadow: 
+                inset 0 2px 2px rgba(255, 255, 255, 0.65),  
+                inset 0 -1px 1.5px rgba(255, 255, 255, 0.2), 
+                0 4px 12px rgba(0, 0, 0, 0.1);    
+                
+            transition: transform 0.2s cubic-bezier(0.25, 0.8, 0.25, 1), background 0.2s ease;
+        }
+
+        .liquid-glass-btn:hover {
+            background: rgba(255, 255, 255, 0.28);
+            transform: scale(1.015);
+        }
+
+        .liquid-glass-btn:active {
+            transform: scale(0.98);
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        /* Stable Direct Inline Text Feedback Row */
+        .inline-feedback-row {
+            margin-top: 18px;
+            font-size: 26px;
+            font-weight: 800;
+            text-align: center;
+            letter-spacing: -0.01em;
+            text-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+            min-height: 32px; 
+            line-height: 1.3;
+        }
+
+        .trial-history-log {
+            font-size: 14px;
+            font-weight: 700;
+            color: rgba(255, 255, 255, 0.85);
+            margin-top: 6px;
+            text-align: center;
+        }
+
+        /* Credits Footer with Infinite Wink Loop */
+        .credits-footer {
+            margin-top: 20px;
+            font-size: 15px;
+            font-weight: 600;
+            color: rgba(255, 255, 255, 0.85);
+            letter-spacing: 0.02em;
+            text-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            border-top: 1px solid rgba(255, 255, 255, 0.15);
+            padding-top: 20px;
+        }
+
+        .wink-emoji {
+            display: inline-block;
+            transform-origin: center;
+            animation: regularWink 3.5s ease-in-out infinite;
+        }
+
+        @keyframes regularWink {
+            0%, 40%, 46%, 100% { transform: scaleY(1); }
+            43% { transform: scaleY(0.1); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="quiz-container">
+        <div class="header-area">
+            <h1 class="main-title">Elite Ball Knowledge Check</h1>
+        </div>
+        
+        <!-- Question 1 Block -->
+        <div class="quiz-card-block">
+            <div class="question-text">Q- Who is the GOAT</div>
+            <div class="options-grid">
+                <button class="liquid-glass-btn" onclick="writeGoatAnswer()">Messi</button>
+                <button class="liquid-glass-btn" onclick="writeGoatAnswer()">Messi</button>
+                <button class="liquid-glass-btn" onclick="writeGoatAnswer()">Messi</button>
+                <button class="liquid-glass-btn" onclick="writeGoatAnswer()">Messi</button>
+            </div>
+            
+            <div id="goat-text" class="inline-feedback-row" style="color: #ffffff;"></div>
+        </div>
+
+        <!-- Question 2 Block -->
+        <div class="quiz-card-block">
+            <div class="question-text">Q- Which nation will win FIFA World Cup 2026</div>
+            <div class="options-grid">
+                <button class="liquid-glass-btn" onclick="writeWorldCupAnswer('Portugal')">Portugal</button>
+                <button class="liquid-glass-btn" onclick="writeWorldCupAnswer('Argentina')">Argentina</button>
+                <button class="liquid-glass-btn" onclick="writeWorldCupAnswer('Spain')">Spain</button>
+                <button class="liquid-glass-btn" onclick="writeWorldCupAnswer('Brazil')">Brazil</button>
+                <button class="liquid-glass-btn" onclick="writeWorldCupAnswer('France')">France</button>
+            </div>
+            
+            <div id="wc-text" class="inline-feedback-row"></div>
+            <div id="wc-history-box" class="trial-history-log"></div>
+        </div>
+
+        <!-- Bottom Footer Branding Segment -->
+        <div class="credits-footer">
+            <span>created by Aarav</span>
+            <span class="wink-emoji">😉</span>
+        </div>
+    </div>
+
+    <script>
+        let sessionTrialCounter = 1;
+
+        function writeGoatAnswer() {
+            document.getElementById('goat-text').innerText = "Absofuckinlutely!!!!";
+        }
+
+        function writeWorldCupAnswer(selectedCountryName) {
+            const mainTextDisplay = document.getElementById('wc-text');
+            const trialHistoryDisplay = document.getElementById('wc-history-box');
+
+            if (selectedCountryName === 'Portugal') {
+                // Integrated requested laugh layout string parameters directly
+                mainTextDisplay.innerHTML = "never in your this life<br><span style='font-size: 22px; opacity: 0.9;'>hahahahahahahaha</span>";
+                mainTextDisplay.style.color = "#ffb3b3"; 
+                trialHistoryDisplay.innerText = ""; 
+            } else {
+                mainTextDisplay.innerText = "cooooooooolllll!!!!!!!!!!";
+                mainTextDisplay.style.color = "#ffffff"; 
+                
+                trialHistoryDisplay.innerHTML = `✓ Trial ${sessionTrialCounter} Logged: Prediction set to ${selectedCountryName}<br>` + trialHistoryDisplay.innerHTML;
+                sessionTrialCounter++;
+            }
+        }
+    </script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
